@@ -1,0 +1,19 @@
+{
+  "name": "first-api-endpoint",
+  "version": "1.0.0",
+  "description": "A beginner-friendly Express.js API with two JSON endpoints.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.3"
+  }
+}
